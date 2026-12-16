@@ -1,6 +1,10 @@
 # Trip-Sarthi-AI-A-Multi-Agent-Travel-Planner-with-LangGraph
 An open-source AI travel planner that turns a natural-language trip request into a practical travel plan with flight suggestions, hotel ideas, and a day-by-day itinerary. The project uses a multi-agent workflow built with LangGraph, LangChain, and FastAPI.
+## Live Demo
 
+**Try the application here:** [Trip Sarthi – AI Travel Planner](https://trip-sarthi-ai-a-multi-agent-travel.onrender.com/)
+
+Explore the live AI-powered travel planner and generate personalized travel plans using a multi-agent workflow.
 ## Why this project?
 
 Planning a trip usually means jumping between multiple websites, tools, and spreadsheets. This project brings that flow into one experience by combining:
